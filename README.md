@@ -2,7 +2,7 @@
   <img src="https://github.com/karripartanen/karripartanen/assets/142801119/4da14a1f-4e8e-42e8-9b6a-dd34076d6135" alt="Karri's profile banner" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Karri 👋</h1>
+<h1 align="center">Hi, I'm Karri!</h1>
 
 <p align="center">
   <strong>Software Engineer · ICT Engineering Student · Espoo, Finland 🇫🇮</strong>
@@ -28,7 +28,7 @@
 
 - **Education:** Finishing my Bachelor's in ICT at Metropolia University of Applied Sciences (graduating Spring 2027).
 - **Thesis:** *Multi-Tenant RAG Architecture: Resource Management and Abuse Prevention* (in progress).
-- **Recent work:** Led the development of a multilingual RAG chatbot for Metropolia ICT students from design to production prep using Python/FastAPI, Next.js, PostgreSQL/pgvector, and Docker.
+- **Recent work:** Design and development of a multilingual RAG chatbot for Metropolia ICT students from design to production prep using Python/FastAPI, Next.js, PostgreSQL/pgvector, and Docker.
 - **Projects:** Built a secure browser-based remote interface (HTTPS/WebSockets) and inter-agent communication features for a cross-platform AI agent management platform.
 
 ### My toolkit
